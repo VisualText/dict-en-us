@@ -8,7 +8,7 @@
 
 @CODE
 
-G("numbers") = getconcept(findroot(),"numbers");
-rmchildren(G("numbers"));
+G.numbers = getconcept(findroot(),"numbers");
+rmchildren(G.numbers);
 
 @@CODE

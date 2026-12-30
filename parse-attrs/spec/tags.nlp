@@ -9,13 +9,13 @@
 @NODES _LINE
 
 @POST
-X("tag") = 1;
+X.tag = 1;
 single();
 @RULES
 _startAttr <- ind attr @@
 
 @POST
-X("tag") = 1;
+X.tag = 1;
 single();
 @RULES
 _endAttr <- end ind @@

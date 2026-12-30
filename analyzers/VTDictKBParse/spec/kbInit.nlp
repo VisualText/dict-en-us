@@ -8,8 +8,8 @@
 
 @CODE
 
-G("dict") = findconcept(findroot(),"dict");
-if (!G("dict")) G("dict") = makeconcept(findroot(),"dict");
-rmchildren(G("dict"));
+G.dict = findconcept(findroot(),"dict");
+if (!G.dict) G.dict = makeconcept(findroot(),"dict");
+rmchildren(G.dict);
 
 @@CODE

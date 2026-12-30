@@ -14,7 +14,7 @@
 <1,1> varz("female");
 
 @POST
-"output.txt" << N("word") << " male\n";
+"output.txt" << N.word << " male\n";
 
 @RULES
 _xNIL <-

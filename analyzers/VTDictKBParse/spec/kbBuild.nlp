@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-L("con") = AddUniqueCon(G("dict"),N("word"));
-AddUniqueStr(L("con"),N("attribute"),N("value"));
+L.con = AddUniqueCon(G.dict,N.word);
+AddUniqueStr(L.con,N.attribute,N.value);
 
 @RULES
 _xNIL <-

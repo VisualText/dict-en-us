@@ -8,12 +8,12 @@
 
 @CODE
 
-L("filename") = G("$kbpath") + "\\en.dict";
+L.filename = G.$kbpath + "\\en.dict";
 
-if (G("$isfirstfile")) {
-	G("dict") = openfile(L("filename"));
+if (G.$isfirstfile) {
+	G.dict = openfile(L.filename);
 } else {
-	G("dict") = openfile(L("filename"),"app");
+	G.dict = openfile(L.filename,"app");
 }
 
 @@CODE

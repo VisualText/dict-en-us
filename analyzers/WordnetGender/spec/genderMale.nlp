@@ -9,7 +9,7 @@
 @PATH _ROOT _LINE _example
 
 @POST
-X("male",2) = 1;
+X2.male = 1;
 
 @RULES
 _xNIL <-

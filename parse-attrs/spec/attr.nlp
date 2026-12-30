@@ -9,7 +9,7 @@
 @PATH _ROOT _attrBlock _attr
 
 @POST
-X("attr",2) = N("$text",1);
+X2.attr = N1.$text;
 
 @RULES
 _xNIL <-

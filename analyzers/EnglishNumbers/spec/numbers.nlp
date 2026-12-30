@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-L("number") = makeconcept(G("numbers"),N("$text",4));
-addnumval(L("number"),"numeric",num(N("$text",8)));
+L.number = makeconcept(G.numbers,N4.$text);
+addnumval(L.number,"numeric",num(N8.$text));
 
 @RULES
 _number <-
