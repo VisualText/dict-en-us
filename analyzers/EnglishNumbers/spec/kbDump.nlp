@@ -8,15 +8,15 @@
 
 @CODE
 
-L("file") = "numbers.dict";
+L.file = "numbers.dict";
 
-L("number") = down(G("numbers"));
+L.number = down(G.numbers);
 addword("numeric");
 
-while (L("number")) {
-	L("name") = conceptname(L("number"));
-	L("file") << L("name") << " numermic=" << str(numval(L("number"),"numeric")) << "\n";
-	L("number") = next(L("number"));
+while (L.number) {
+	L.name = conceptname(L.number);
+	L.file << L.name << " numermic=" << str(numval(L.number,"numeric")) << "\n";
+	L.number = next(L.number);
 }
 
 @@CODE

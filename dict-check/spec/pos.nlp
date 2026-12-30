@@ -9,9 +9,9 @@
 @NODES _ROOT
 
 @POST
-L("con") = AddUniqueCon(G("pos"),N("$text",3));
-"pos.txt" << N("$text",3) << "\n";
-IncrementCount(L("con"),"count");
+L.con = AddUniqueCon(G.pos,N3.$text);
+"pos.txt" << N3.$text << "\n";
+IncrementCount(L.con,"count");
 
 @RULES
 _xNIL <-

@@ -14,7 +14,7 @@
 <1,1> var("male");
 
 @POST
-"both.txt" << N("word") << " " << N("example") << "\n";
+"both.txt" << N.word << " " << N.example << "\n";
 
 @RULES
 _xNIL <-

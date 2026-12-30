@@ -12,9 +12,9 @@
 <3,3> lowercase();
 
 @POST
-if (!X("word",2)) {
-	X("word",2) = N("$text",3);
-	"words.txt" << N("$text",3) << "\n";
+if (!X2.word) {
+	X2.word = N3.$text;
+	"words.txt" << N3.$text << "\n";
 }
 
 @RULES

@@ -9,11 +9,11 @@
 @NODES _attrBlock
 
 @POST
-pnrename(N(1),"_word");
-pnrename(N(2),"_zero");
-pnrename(N(3),"_attr");
-pnrename(N(4),"_type");
-pnrename(N(5),"_value");
+pnrename(N1,"_word");
+pnrename(N2,"_zero");
+pnrename(N3,"_attr");
+pnrename(N4,"_type");
+pnrename(N5,"_value");
 
 @RULES
 _xNIL <-

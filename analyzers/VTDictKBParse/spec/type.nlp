@@ -9,7 +9,7 @@
 @PATH _ROOT _attr _type _LINE
 
 @POST
-X("type",2) = N("word",1);
+X2.type = N1.word;
 @RULES
 _xNIL <-
 	_string

@@ -8,8 +8,8 @@
 
 @CODE
 
-G("pos") = findconcept(findroot(),"pos");
-if (!G("pos")) G("pos") = makeconcept(findroot(),"pos");
-rmchildren(G("pos"));
+G.pos = findconcept(findroot(),"pos");
+if (!G.pos) G.pos = makeconcept(findroot(),"pos");
+rmchildren(G.pos);
 
 @@CODE

@@ -9,9 +9,9 @@
 @NODES _attr
 
 @POST
-X("word") = N("$text",20);
-X("type") = N("$text",8);
-"words.txt" << N("$text",8) << " " << N("$text",20)<< "\n";
+X.word = N20.$text;
+X.type = N8.$text;
+"words.txt" << N8.$text << " " << N20.$text<< "\n";
 
 @RULES
 _xNIL <-

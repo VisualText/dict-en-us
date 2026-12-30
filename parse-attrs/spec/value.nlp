@@ -9,7 +9,7 @@
 @PATH _ROOT _attrBlock _value
 
 @POST
-X("value",2) = PartOfSpeech(N("$text",1));
+X2.value = PartOfSpeech(N1.$text);
 
 @RULES
 _xNIL <-

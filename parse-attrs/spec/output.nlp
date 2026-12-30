@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-G("dict") << N("word") << " " << N("attr") << "=" << N("value") << "\n";
+G.dict << N.word << " " << N.attr << "=" << N.value << "\n";
 
 @RULES
 _xNIL <-

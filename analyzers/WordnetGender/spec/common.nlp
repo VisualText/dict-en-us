@@ -12,8 +12,8 @@
 <3,3> lowercase();
 
 @POST
-X("word") = N("$text",3);
-"words.txt" << N("$text",3) << "\n";
+X.word = N3.$text;
+"words.txt" << N3.$text << "\n";
 
 @RULES
 _xNIL <-

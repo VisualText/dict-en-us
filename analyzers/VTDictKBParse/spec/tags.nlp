@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-X("start") = 1;
+X.start = 1;
 single();
 @RULES
 _start <- 
@@ -18,7 +18,7 @@ _start <-
 	@@
 
 @POST
-X("end") = 1;
+X.end = 1;
 single();
 @RULES
 _end <- 

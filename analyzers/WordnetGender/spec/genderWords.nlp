@@ -9,7 +9,7 @@
 @PATH _ROOT _LINE _example
 
 @POST
-X("gender",2) = "male";
+X2.gender = "male";
 
 @RULES
 _xNIL <-
@@ -17,7 +17,7 @@ _xNIL <-
 	@@
 
 @POST
-X("gender",2) = "female";
+X2.gender = "female";
 
 @RULES
 _xNIL <-
